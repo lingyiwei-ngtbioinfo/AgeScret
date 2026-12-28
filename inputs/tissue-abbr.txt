@@ -1,0 +1,47 @@
+raw_tissue	tissue	abbr
+Bladder	Bladder	Bladder
+Blood	Blood (Peripheral Blood)	Blood
+Bone_Marrow	Bone Marrow	Bone Marrow
+Eye	Eye	Eye
+Fat	Fat	Fat
+Heart	Heart	Heart
+Kidney	Kidney	Kidney
+Large_Intestine	Large Intestine (Colon, Caecum)	Large Intestine
+Liver	Liver	Liver
+Lung	Lung	Lung
+Lymph_Node	Lymph (Lymph Node)	Lymph
+Mammary	Breast (Mammary)	Breast
+Muscle	Muscle (Skeletal Muscle)	Muscle
+Pancreas	Pancreas	Pancreas
+Prostate	Prostate	Prostate
+Salivary_Gland	Salivary Gland	Salivary Gland
+Skin	Skin	Skin
+Small_Intestine	Small Intestine (Jejunum Epithelial, Jejunum Lamina Propria, Ileum)	Small Intestine
+Spleen	Spleen	Spleen
+Thymus	Thymus	Thymus
+Tongue	Tongue	Tongue
+Trachea	Trachea	Trachea
+Uterus	Uterus	Uterus
+Vasculature	Vasculature	Vasculature
+Bone_marrow	Bone Marrow	Bone Marrow
+Caecum	Large Intestine (Colon, Caecum)	Large Intestine
+Ileum	Small Intestine (Jejunum Epithelial, Jejunum Lamina Propria, Ileum)	Small Intestine
+Jejunum_epithelial	Small Intestine (Jejunum Epithelial, Jejunum Lamina Propria, Ileum)	Small Intestine
+Jejunum_lamina_propria	Small Intestine (Jejunum Epithelial, Jejunum Lamina Propria, Ileum)	Small Intestine
+Lung-draining_lymph_nodes	Lymph (Lymph Node)	Lymph
+Lungs	Lung	Lung
+Mesenteric_lymph_nodes	Lymph (Lymph Node)	Lymph
+Omentum	Omentum	Omentum
+Skeletal_muscle	Muscle (Skeletal Muscle)	Muscle
+Skeletal muscle	Muscle (Skeletal Muscle)	Muscle
+Breast	Breast (Mammary)	Breast
+Esophagus mucosa	Esophagus (Esophagus Mucosa, Esophagus Muscularis)	Esophagus
+Esophagus muscularis	Esophagus (Esophagus Mucosa, Esophagus Muscularis)	Esophagus
+Bone	Bone	Bone
+colon	Large Intestine (Colon, Caecum)	Large Intestine
+lymph	Lymph (Lymph Node)	Lymph
+esophagus	Esophagus (Esophagus Mucosa, Esophagus Muscularis)	Esophagus
+lung	Lung	Lung
+spleen	Spleen	Spleen
+Peripheral_blood	Blood (Peripheral Blood)	Blood
+CSF	CSF	CSF

@@ -1,0 +1,470 @@
+study	tissue	cellType	cellNumber	per
+TSC,Science,2022	Bladder	Immune cells-NK cell	2168	0.178099071716093
+TSC,Science,2022	Bladder	Fibroblast	3849	0.31619157151072
+TSC,Science,2022	Bladder	Immune cells-Granulocyte	1601	0.131520578329089
+TSC,Science,2022	Bladder	Immune cells-Monocyte	1251	0.102768421917358
+TSC,Science,2022	Bladder	Immune cells-B cell	1135	0.0932391357923273
+TSC,Science,2022	Bladder	Smooth muscle cells	1033	0.0848599359237657
+TSC,Science,2022	Bladder	Immune cells-Mast cell	304	0.0249733015690463
+TSC,Science,2022	Bladder	Transient-amplifying (TA) cells	265	0.0217694898545962
+TSC,Science,2022	Bladder	Glomerular parietal epithelial cell	246	0.0202086585065308
+TSC,Science,2022	Bladder	Cholangiocyte	178	0.0146225252608231
+TSC,Science,2022	Bladder	Endothelial cell-Endocardial cell	143	0.01174730961965
+TSC,Science,2022	Blood	Erythrocyte	10324	0.255557205802267
+TSC,Science,2022	Blood	Immune cells-Eosinophil	7133	0.176568146937967
+TSC,Science,2022	Blood	Immune cells-Macrophage	10536	0.260804990346057
+TSC,Science,2022	Blood	Immune cells-T cell-Global	3650	0.0903510074756176
+TSC,Science,2022	Blood	Immune cells-NK cell	2628	0.0650527253824447
+TSC,Science,2022	Blood	Immune cells-B cell	1785	0.0441853557106787
+TSC,Science,2022	Blood	Endothelial cell-lympathic Endothelial cells	1465	0.0362641714936383
+TSC,Science,2022	Blood	Immune cells-Granulocyte	1057	0.0261646616169117
+TSC,Science,2022	Blood	Immune cells-Monocyte	1033	0.0255705728006337
+TSC,Science,2022	Blood	Hepatocyte	787	0.0194811624337839
+TSC,Science,2022	Bone Marrow	Immune cells-T cell-Global	1914	0.18125
+TSC,Science,2022	Bone Marrow	Immune cells-Granulocyte	2201	0.20842803030303
+TSC,Science,2022	Bone Marrow	Immune cells-Monocyte	1093	0.103503787878788
+TSC,Science,2022	Bone Marrow	Progenitor cells	1413	0.133806818181818
+TSC,Science,2022	Bone Marrow	Transient-amplifying (TA) cells	793	0.075094696969697
+TSC,Science,2022	Bone Marrow	Immune cells-T cell-Cd8+ T cell	762	0.0721590909090909
+TSC,Science,2022	Bone Marrow	Immune cells-B cell	1058	0.100189393939394
+TSC,Science,2022	Bone Marrow	Immune cells-NK cell	476	0.0450757575757576
+TSC,Science,2022	Bone Marrow	Glomerular parietal epithelial cell	398	0.0376893939393939
+TSC,Science,2022	Bone Marrow	Immune cells-Macrophage	222	0.0210227272727273
+TSC,Science,2022	Bone Marrow	Epicardial cell	115	0.0108901515151515
+TSC,Science,2022	Bone Marrow	Mesothelial cell	115	0.0108901515151515
+TSC,Science,2022	Eye	Fibroblast	1624	0.31266846361186
+TSC,Science,2022	Eye	Cholangiocyte	1038	0.1998459761263
+TSC,Science,2022	Eye	Enteroendocrine cells	758	0.145937620331151
+TSC,Science,2022	Eye	Glomerular parietal epithelial cell	314	0.0604543704274162
+TSC,Science,2022	Eye	Endothelial cell-Endocardial cell	273	0.0525606469002695
+TSC,Science,2022	Eye	Endothelial cell-lympathic Endothelial cells	273	0.0525606469002695
+TSC,Science,2022	Eye	Immune cells-NK cell	227	0.0437042741624952
+TSC,Science,2022	Eye	Immune cells-Macrophage	317	0.0610319599537928
+TSC,Science,2022	Eye	Enterocyte cells	216	0.0415864458991144
+TSC,Science,2022	Eye	Immune cells-B cell	82	0.0157874470542934
+TSC,Science,2022	Eye	Smooth muscle cells	72	0.0138621486330381
+TSC,Science,2022	Fat	Fibroblast	1961	0.18065407646246
+TSC,Science,2022	Fat	Immune cells-NK cell	1713	0.157807461999079
+TSC,Science,2022	Fat	Endothelial cell-Global	2023	0.186365730078305
+TSC,Science,2022	Fat	Beta cell	1047	0.0964532473514509
+TSC,Science,2022	Fat	FAP cell	1482	0.136526946107784
+TSC,Science,2022	Fat	Endothelial cell-Endocardial cell	712	0.0655918931368033
+TSC,Science,2022	Fat	Immune cells-Macrophage	873	0.0804237678489176
+TSC,Science,2022	Fat	Smooth muscle cells	446	0.0410870566559189
+TSC,Science,2022	Fat	Immune cells-Eosinophil	412	0.0379548595117457
+TSC,Science,2022	Fat	Immune cells-Plasma cell	186	0.0171349608475357
+TSC,Science,2022	Heart	Hepatocyte	2221	0.375042215467747
+TSC,Science,2022	Heart	Endothelial cell-Endocardial cell	1189	0.200776764606552
+TSC,Science,2022	Heart	Cardiomyoscyte	1130	0.19081391421817
+TSC,Science,2022	Heart	Cholangiocyte	903	0.152482269503546
+TSC,Science,2022	Heart	Pericyte	224	0.0378250591016548
+TSC,Science,2022	Heart	Stem cell	128	0.0216143194866599
+TSC,Science,2022	Heart	Immune cells-Global	127	0.0214454576156704
+TSC,Science,2022	Kidney	Glomerular parietal epithelial cell	501	0.653194263363755
+TSC,Science,2022	Kidney	Immune cells-Global	231	0.301173402868318
+TSC,Science,2022	Kidney	Transient-amplifying (TA) cells	35	0.045632333767927
+TSC,Science,2022	Large Intestine	Immune cells-NK cell	1903	0.437571855598988
+TSC,Science,2022	Large Intestine	Immune cells-T cell-Cd8+ T cell	1140	0.26212922510922
+TSC,Science,2022	Large Intestine	Schwann cell	364	0.0836974017015406
+TSC,Science,2022	Large Intestine	Immune cells-B cell	544	0.125086226718786
+TSC,Science,2022	Large Intestine	FAP cell	194	0.04460795585192
+TSC,Science,2022	Large Intestine	Immune cells-Dendritic cell	110	0.0252931708438722
+TSC,Science,2022	Large Intestine	Endothelial cell-Endocardial cell	94	0.0216141641756726
+TSC,Science,2022	Liver	Immune cells-Macrophage	130	0.268595041322314
+TSC,Science,2022	Liver	Erythrocyte	127	0.262396694214876
+TSC,Science,2022	Liver	Immune cells-NK cell	87	0.179752066115702
+TSC,Science,2022	Liver	Hepatocyte	77	0.159090909090909
+TSC,Science,2022	Liver	Endothelial cell-lympathic Endothelial cells	63	0.130165289256198
+TSC,Science,2022	Lung	Glomerular parietal epithelial cell	3345	0.151735087321388
+TSC,Science,2022	Lung	Hepatocyte	3239	0.146926740757541
+TSC,Science,2022	Lung	Immune cells-Macrophage	2050	0.0929916080743933
+TSC,Science,2022	Lung	Immune cells-Monocyte	3649	0.16552506237242
+TSC,Science,2022	Lung	Cholangiocyte	1602	0.0726695395781356
+TSC,Science,2022	Lung	Endothelial cell-Vascular endothelial cells	1439	0.0652755726922205
+TSC,Science,2022	Lung	Kuppfer cells(Macrophage)	1354	0.0614198230891359
+TSC,Science,2022	Lung	Endothelial cell-Endocardial cell	1131	0.0513041506010433
+TSC,Science,2022	Lung	Immune cells-NK cell	1046	0.0474484009979587
+TSC,Science,2022	Lung	Immune cells-Granulocyte	843	0.038239963710592
+TSC,Science,2022	Lung	Progenitor cells	542	0.0245860739396689
+TSC,Science,2022	Lung	Fibroblast	538	0.0244046268995237
+TSC,Science,2022	Lung	Endothelial cell-Global	403	0.0182807892946246
+TSC,Science,2022	Lung	Smooth muscle cells	380	0.01723746881379
+TSC,Science,2022	Lung	Immune cells-Mast cell	252	0.0114311635291449
+TSC,Science,2022	Lung	Type2 pneumocyte	232	0.0105239283284191
+TSC,Science,2022	Lymph	Immune cells-T cell-Global	18143	0.501063271562319
+TSC,Science,2022	Lymph	Immune cells-B cell	12006	0.331575022784391
+TSC,Science,2022	Lymph	Immune cells-T cell-Cd8+ T cell	2912	0.0804219945317463
+TSC,Science,2022	Lymph	Immune cells-Granulocyte	1256	0.034687508630451
+TSC,Science,2022	Lymph	Immune cells-NK cell	1401	0.038692037891132
+TSC,Science,2022	Lymph	Type1 pneumocyte	491	0.0135601645999613
+TSC,Science,2022	Breast	Immune cells-NK cell	2095	0.237528344671202
+TSC,Science,2022	Breast	Immune cells-Granulocyte	1890	0.214285714285714
+TSC,Science,2022	Breast	Glomerular parietal epithelial cell	1803	0.204421768707483
+TSC,Science,2022	Breast	FAP cell	1777	0.201473922902494
+TSC,Science,2022	Breast	Smooth muscle cells	552	0.0625850340136054
+TSC,Science,2022	Breast	Endothelial cell-Endocardial cell	372	0.0421768707482993
+TSC,Science,2022	Breast	Immune cells-B cell	183	0.0207482993197279
+TSC,Science,2022	Breast	Immune cells-Macrophage	148	0.0167800453514739
+TSC,Science,2022	Muscle	Fibroblast	5148	0.36095919225915
+TSC,Science,2022	Muscle	Progenitor cells	2896	0.203057074744075
+TSC,Science,2022	Muscle	Endothelial cell-Endocardial cell	1462	0.102510166877016
+TSC,Science,2022	Muscle	Satellite cell	1451	0.101738886551676
+TSC,Science,2022	Muscle	Endothelial cell-Global	990	0.0694152292806058
+TSC,Science,2022	Muscle	Smooth muscle cells	742	0.052026363763848
+TSC,Science,2022	Muscle	Immune cells-Granulocyte	694	0.0486607768896368
+TSC,Science,2022	Muscle	Immune cells-T cell-Cd8+ T cell	483	0.0338662179217501
+TSC,Science,2022	Muscle	Stem cell	244	0.0171083999439069
+TSC,Science,2022	Muscle	Stellate cell	152	0.0106576917683354
+TSC,Science,2022	Pancreas	Hepatocyte	1901	0.285178517851785
+TSC,Science,2022	Pancreas	Endothelial cell-Global	1395	0.209270927092709
+TSC,Science,2022	Pancreas	Immune cells-Granulocyte	1081	0.162166216621662
+TSC,Science,2022	Pancreas	Glomerular parietal epithelial cell	606	0.0909090909090909
+TSC,Science,2022	Pancreas	Immune cells-T cell-Cd8+ T cell	388	0.0582058205820582
+TSC,Science,2022	Pancreas	Immune cells-T cell-Cd4 T cell	222	0.0333033303330333
+TSC,Science,2022	Pancreas	Cholangiocyte	212	0.0318031803180318
+TSC,Science,2022	Pancreas	Fibroblast	321	0.0481548154815482
+TSC,Science,2022	Pancreas	Endothelial cell-lympathic Endothelial cells	163	0.0244524452445245
+TSC,Science,2022	Pancreas	Endothelial cell-Endocardial cell	154	0.0231023102310231
+TSC,Science,2022	Pancreas	Progenitor cells	131	0.0196519651965197
+TSC,Science,2022	Pancreas	Enteroendocrine cells	92	0.0138013801380138
+TSC,Science,2022	Prostate	Immune cells-Dendritic cell	4359	0.762196188144781
+TSC,Science,2022	Prostate	Immune cells-T cell-Cd8+ T cell	534	0.0933729673019759
+TSC,Science,2022	Prostate	Immune cells-Macrophage	267	0.0466864836509879
+TSC,Science,2022	Prostate	Distal tubule epithelial cell	218	0.0381185521944396
+TSC,Science,2022	Prostate	Endothelial cell-Endocardial cell	178	0.031124322433992
+TSC,Science,2022	Prostate	Progenitor cells	92	0.0160867284490296
+TSC,Science,2022	Prostate	Erythrocyte	71	0.0124147578247945
+TSC,Science,2022	Salivary Gland	Immune cells-Granulocyte	3797	0.264802287467745
+TSC,Science,2022	Salivary Gland	Immune cells-B cell	2199	0.153357974754167
+TSC,Science,2022	Salivary Gland	Immune cells-T cell-Cd8+ T cell	1838	0.1281818815817
+TSC,Science,2022	Salivary Gland	Glomerular parietal epithelial cell	1693	0.118069600390543
+TSC,Science,2022	Salivary Gland	Immune cells-Monocyte	1426	0.0994490550247576
+TSC,Science,2022	Salivary Gland	Immune cells-Macrophage	1108	0.0772717762744961
+TSC,Science,2022	Salivary Gland	Fibroblast	1712	0.119394657925936
+TSC,Science,2022	Salivary Gland	Endothelial cell-Endocardial cell	374	0.0260827114861566
+TSC,Science,2022	Salivary Gland	Smooth muscle cells	192	0.0133900550944975
+TSC,Science,2022	Skin	Immune cells-T cell-Cd8+ T cell	2287	0.253941816566733
+TSC,Science,2022	Skin	FAP cell	2652	0.294470353097935
+TSC,Science,2022	Skin	Endothelial cell-Endocardial cell	1212	0.134576948700866
+TSC,Science,2022	Skin	Immune cells-Granulocyte	887	0.0984898956251388
+TSC,Science,2022	Skin	Cholangiocyte	620	0.068842993559849
+TSC,Science,2022	Skin	Immune cells-Global	421	0.0467466133688652
+TSC,Science,2022	Skin	Immune cells-T cell-Global	421	0.0467466133688652
+TSC,Science,2022	Skin	Smooth muscle cells	366	0.0406395736175883
+TSC,Science,2022	Skin	Fibroblast	140	0.0155451920941594
+TSC,Science,2022	Small Intestine	Immune cells-NK cell	1936	0.506276150627615
+TSC,Science,2022	Small Intestine	Immune cells-T cell-Global	1305	0.341265690376569
+TSC,Science,2022	Small Intestine	Immune cells-B cell	454	0.118723849372385
+TSC,Science,2022	Small Intestine	Fibroblast	69	0.0180439330543933
+TSC,Science,2022	Small Intestine	Progenitor cells	60	0.0156903765690377
+TSC,Science,2022	Spleen	Immune cells-T cell-Global	4259	0.158935701757659
+TSC,Science,2022	Spleen	Immune cells-Granulocyte	4373	0.163189909318207
+TSC,Science,2022	Spleen	Immune cells-B cell	6763	0.252378997648991
+TSC,Science,2022	Spleen	Immune cells-T cell-Cd8+ T cell	3450	0.128745755121842
+TSC,Science,2022	Spleen	Immune cells-Macrophage	3131	0.116841437474344
+TSC,Science,2022	Spleen	Immune cells-NK cell	2146	0.0800835914468037
+TSC,Science,2022	Spleen	Immune cells-Monocyte	1581	0.0589991416949659
+TSC,Science,2022	Spleen	Paneth cell	457	0.0170541478523715
+TSC,Science,2022	Spleen	Immune cells-Mast cell	361	0.0134716572750681
+TSC,Science,2022	Spleen	Endothelial cell-lympathic Endothelial cells	276	0.0102996604097474
+TSC,Science,2022	Thymus	Immune cells-T cell-Global	9869	0.356680761863457
+TSC,Science,2022	Thymus	Immune cells-Granulocyte	5089	0.183924247352633
+TSC,Science,2022	Thymus	Fibroblast	2876	0.103943040948354
+TSC,Science,2022	Thymus	Endothelial cell-Global	1672	0.0604286385485561
+TSC,Science,2022	Thymus	Immune cells-B cell	4381	0.158336043948101
+TSC,Science,2022	Thymus	Smooth muscle cells	1278	0.0461888756369945
+TSC,Science,2022	Thymus	Immune cells-Plasma cell	1353	0.0488994904044237
+TSC,Science,2022	Thymus	Endothelial cell-Endocardial cell	1151	0.0415989012974809
+TSC,Science,2022	Tongue	Immune cells-B cell	1710	0.227272727272727
+TSC,Science,2022	Tongue	Distal tubule epithelial cell	1366	0.181552365762892
+TSC,Science,2022	Tongue	Immune cells-Granulocyte	2061	0.273923444976077
+TSC,Science,2022	Tongue	Glomerular parietal epithelial cell	672	0.0893141945773525
+TSC,Science,2022	Tongue	Immune cells-Global	572	0.0760233918128655
+TSC,Science,2022	Tongue	Endothelial cell-Global	316	0.0419989367357788
+TSC,Science,2022	Tongue	Immune cells-NK cell	288	0.0382775119617225
+TSC,Science,2022	Tongue	Immune cells-T cell-Cd4 T cell	243	0.0322966507177034
+TSC,Science,2022	Tongue	Endothelial cell-Endocardial cell	203	0.0269803296119086
+TSC,Science,2022	Tongue	Stem cell	93	0.0123604465709729
+TSC,Science,2022	Trachea	Cholangiocyte	1327	0.211608993780896
+TSC,Science,2022	Trachea	Glomerular parietal epithelial cell	1157	0.1845000797321
+TSC,Science,2022	Trachea	Fibroblast	1038	0.165523839897943
+TSC,Science,2022	Trachea	Immune cells-Granulocyte	754	0.120236007016425
+TSC,Science,2022	Trachea	Immune cells-NK cell	600	0.0956785201722213
+TSC,Science,2022	Trachea	Immune cells-B cell	563	0.089778344761601
+TSC,Science,2022	Trachea	Immune cells-T cell-Cd4 T cell	268	0.0427364056769255
+TSC,Science,2022	Trachea	Endothelial cell-Endocardial cell	176	0.0280656992505183
+TSC,Science,2022	Trachea	Collecting duct cell-Collecting duct intercalated cell	112	0.017859990432148
+TSC,Science,2022	Trachea	Beta cell	103	0.0164248126295647
+TSC,Science,2022	Trachea	Cillated cell	97	0.0154680274278424
+TSC,Science,2022	Trachea	Immune cells-Macrophage	76	0.0121192792218147
+TSC,Science,2022	Uterus	Endothelial cell-Endocardial cell	1525	0.314432989690722
+TSC,Science,2022	Uterus	Fibroblast	898	0.185154639175258
+TSC,Science,2022	Uterus	Cholangiocyte	865	0.178350515463918
+TSC,Science,2022	Uterus	Smooth muscle cells	503	0.103711340206186
+TSC,Science,2022	Uterus	Immune cells-NK cell	414	0.085360824742268
+TSC,Science,2022	Uterus	Progenitor cells	267	0.0550515463917526
+TSC,Science,2022	Uterus	Immune cells-Granulocyte	244	0.0503092783505155
+TSC,Science,2022	Uterus	Endothelial cell-lympathic Endothelial cells	134	0.0276288659793814
+TSC,Science,2022	Vasculature	Immune cells-Granulocyte	4787	0.361419403548509
+TSC,Science,2022	Vasculature	Fibroblast	2222	0.167761419403548
+TSC,Science,2022	Vasculature	Smooth muscle cells	2923	0.220687051717629
+TSC,Science,2022	Vasculature	Endothelial cell-Endocardial cell	1181	0.0891657229143073
+TSC,Science,2022	Vasculature	Satellite cell	873	0.065911664779162
+TSC,Science,2022	Vasculature	Immune cells-NK cell	394	0.0297470743676859
+TSC,Science,2022	Vasculature	Cholangiocyte	317	0.0239335598338996
+TSC,Science,2022	Vasculature	Progenitor cells	317	0.0239335598338996
+TSC,Science,2022	Vasculature	Endothelial cell-Global	231	0.017440543601359
+Conda,Science,2022	Blood	Immune cells-T cell-Global	6965	0.320465629888654
+Conda,Science,2022	Blood	Immune cells-T cell-Cd8+ T cell	2895	0.133201435538787
+Conda,Science,2022	Blood	Immune cells-NK cell	4675	0.215100763780252
+Conda,Science,2022	Blood	Immune cells-Macrophage	1659	0.0763320143553879
+Conda,Science,2022	Blood	Erythrocyte	1655	0.0761479709211374
+Conda,Science,2022	Blood	Immune cells-Granulocyte	1652	0.0760099383454495
+Conda,Science,2022	Blood	Immune cells-Monocyte	1152	0.0530045090641391
+Conda,Science,2022	Blood	Hepatocyte	505	0.0232354835741235
+Conda,Science,2022	Blood	Immune cells-B cell	344	0.0158277353455415
+Conda,Science,2022	Blood	Transient-amplifying (TA) cells	232	0.010674519186528
+Conda,Science,2022	Bone Marrow	Immune cells-T cell-Global	7520	0.237576217104224
+Conda,Science,2022	Bone Marrow	Immune cells-NK cell	6060	0.191451047294095
+Conda,Science,2022	Bone Marrow	Immune cells-T cell-Cd8+ T cell	4339	0.137080213565855
+Conda,Science,2022	Bone Marrow	Erythrocyte	2990	0.0944618203645784
+Conda,Science,2022	Bone Marrow	Immune cells-Macrophage	3151	0.0995482260765172
+Conda,Science,2022	Bone Marrow	Endothelial cell-Vascular endothelial cells	1968	0.0621742014974884
+Conda,Science,2022	Bone Marrow	Immune cells-B cell	1678	0.0530123526995861
+Conda,Science,2022	Bone Marrow	Immune cells-Monocyte	1316	0.0415758379932392
+Conda,Science,2022	Bone Marrow	Immune cells-Granulocyte	1007	0.031813730136164
+Conda,Science,2022	Bone Marrow	Transient-amplifying (TA) cells	884	0.027927842542571
+Conda,Science,2022	Bone Marrow	Glomerular parietal epithelial cell	392	0.0123842921681989
+Conda,Science,2022	Bone Marrow	Immune cells-Plasma cell	348	0.0109942185574827
+Conda,Science,2022	Large Intestine	Immune cells-NK cell	193	0.641196013289037
+Conda,Science,2022	Large Intestine	Immune cells-B cell	108	0.358803986710963
+Conda,Science,2022	Small Intestine	Immune cells-T cell-Global	968	0.0226910454758556
+Conda,Science,2022	Small Intestine	Immune cells-T cell-Cd8+ T cell	12047	0.282395686826067
+Conda,Science,2022	Small Intestine	Immune cells-B cell	6691	0.156844819503047
+Conda,Science,2022	Small Intestine	Immune cells-Macrophage	644	0.0150961087669948
+Conda,Science,2022	Small Intestine	Endothelial cell-Vascular endothelial cells	5152	0.120768870135959
+Conda,Science,2022	Small Intestine	Immune cells-T cell-Cd4 T cell	4464	0.10464135021097
+Conda,Science,2022	Small Intestine	Hepatocyte	2889	0.0677215189873418
+Conda,Science,2022	Small Intestine	Cardiomyoscyte	946	0.0221753398968589
+Conda,Science,2022	Small Intestine	Immune cells-NK cell	6928	0.162400375058603
+Conda,Science,2022	Small Intestine	Immune cells-Granulocyte	342	0.0080168776371308
+Conda,Science,2022	Small Intestine	Cholangiocyte	1242	0.0291139240506329
+Conda,Science,2022	Small Intestine	Immune cells-Mast cell	347	0.00813408345053915
+Conda,Science,2022	Liver	Immune cells-T cell-Cd8+ T cell	1698	0.200117855038303
+Conda,Science,2022	Liver	Immune cells-NK cell	2794	0.329286977018268
+Conda,Science,2022	Liver	Erythrocyte	838	0.0987625220978197
+Conda,Science,2022	Liver	Immune cells-T cell-Global	821	0.0967589864466706
+Conda,Science,2022	Liver	Immune cells-Granulocyte	947	0.111608721272834
+Conda,Science,2022	Liver	Tuft cell	493	0.0581025338833235
+Conda,Science,2022	Liver	Immune cells-Macrophage	530	0.0624631703005303
+Conda,Science,2022	Liver	Immune cells-B cell	364	0.042899233942251
+Conda,Science,2022	Lymph	Immune cells-NK cell	15760	0.209246129743222
+Conda,Science,2022	Lymph	Endothelial cell-Vascular endothelial cells	8228	0.109243474335484
+Conda,Science,2022	Lymph	Erythrocyte	7989	0.106070262088744
+Conda,Science,2022	Lymph	Immune cells-B cell	16768	0.222629384742027
+Conda,Science,2022	Lymph	Immune cells-T cell-Global	6342	0.0842029793674819
+Conda,Science,2022	Lymph	Immune cells-T cell-Cd4 T cell	8897	0.11812581321862
+Conda,Science,2022	Lymph	Immune cells-T cell-Cd8+ T cell	5891	0.0782150349186118
+Conda,Science,2022	Lymph	Immune cells-Global	2262	0.0300326615151757
+Conda,Science,2022	Lymph	Immune cells-Plasma cell	742	0.00985156270745373
+Conda,Science,2022	Lymph	Immune cells-Granulocyte	600	0.00796622321357444
+Conda,Science,2022	Lymph	Hepatocyte	1556	0.0206590722005364
+Conda,Science,2022	Lymph	Immune cells-Macrophage	283	0.00375740194906928
+Conda,Science,2022	Lung	Immune cells-Macrophage	12864	0.562213189982955
+Conda,Science,2022	Lung	Immune cells-T cell-Global	2661	0.116297364625672
+Conda,Science,2022	Lung	Immune cells-NK cell	2578	0.112669900791049
+Conda,Science,2022	Lung	Progenitor cells	1604	0.0701018312136707
+Conda,Science,2022	Lung	Immune cells-T cell-Cd8+ T cell	1304	0.0569905161487697
+Conda,Science,2022	Lung	Paneth cell	601	0.0262663345133517
+Conda,Science,2022	Lung	Cholangiocyte	539	0.0235566627332721
+Conda,Science,2022	Lung	Transient-amplifying (TA) cells	406	0.017743979721166
+Conda,Science,2022	Lung	Enteroendocrine cells	324	0.0141602202700931
+Conda,Science,2022	Omentum	Immune cells-NK cell	325	0.691489361702128
+Conda,Science,2022	Omentum	Immune cells-B cell	94	0.2
+Conda,Science,2022	Omentum	Immune cells-Monocyte	51	0.108510638297872
+Conda,Science,2022	Muscle	Immune cells-T cell-Cd8+ T cell	260	0.346205059920107
+Conda,Science,2022	Muscle	Immune cells-Granulocyte	162	0.215712383488682
+Conda,Science,2022	Muscle	Immune cells-NK cell	129	0.171770972037284
+Conda,Science,2022	Muscle	Immune cells-T cell-Global	106	0.141145139813582
+Conda,Science,2022	Muscle	Immune cells-B cell	59	0.0785619174434088
+Conda,Science,2022	Muscle	Transient-amplifying (TA) cells	35	0.0466045272969374
+Conda,Science,2022	Spleen	Immune cells-T cell-Cd4 T cell	15124	0.259715281713118
+Conda,Science,2022	Spleen	Immune cells-B cell	20435	0.350917864441124
+Conda,Science,2022	Spleen	Immune cells-T cell-Cd8+ T cell	6465	0.111019525011591
+Conda,Science,2022	Spleen	Immune cells-NK cell	6944	0.119245101574708
+Conda,Science,2022	Spleen	Immune cells-Granulocyte	4561	0.0783232874830423
+Conda,Science,2022	Spleen	Erythrocyte	2691	0.0462109113389315
+Conda,Science,2022	Spleen	Immune cells-Plasma cell	1191	0.0204523208490031
+Conda,Science,2022	Spleen	Immune cells-Macrophage	822	0.0141157075884808
+Eraslan,Science,2022	Breast	Satellite cell	195	0.331632653061224
+Eraslan,Science,2022	Breast	Glomerular parietal epithelial cell	129	0.219387755102041
+Eraslan,Science,2022	Breast	Fibroblast	111	0.188775510204082
+Eraslan,Science,2022	Breast	Immune cells-Mast cell	92	0.156462585034014
+Eraslan,Science,2022	Breast	Cholangiocyte	61	0.103741496598639
+Eraslan,Science,2022	Esophagus	Transient-amplifying (TA) cells	985	0.128088426527958
+Eraslan,Science,2022	Esophagus	Immune cells-Granulocyte	856	0.111313394018205
+Eraslan,Science,2022	Esophagus	Progenitor cells	579	0.0752925877763329
+Eraslan,Science,2022	Esophagus	Stellate cell	1295	0.168400520156047
+Eraslan,Science,2022	Esophagus	Cholangiocyte	402	0.0522756827048114
+Eraslan,Science,2022	Esophagus	Endothelial cell-Endocardial cell	598	0.0777633289986996
+Eraslan,Science,2022	Esophagus	Distal tubule epithelial cell	413	0.0537061118335501
+Eraslan,Science,2022	Esophagus	Fibroblast	194	0.0252275682704811
+Eraslan,Science,2022	Esophagus	Immune cells-Macrophage	145	0.0188556566970091
+Eraslan,Science,2022	Esophagus	Endothelial cell-Global	190	0.0247074122236671
+Eraslan,Science,2022	Esophagus	Immune cells-Global	58	0.00754226267880364
+Eraslan,Science,2022	Esophagus	Pericyte	856	0.111313394018205
+Eraslan,Science,2022	Esophagus	Smooth muscle cells	468	0.0608582574772432
+Eraslan,Science,2022	Esophagus	FAP cell	232	0.0301690507152146
+Eraslan,Science,2022	Esophagus	Glomerular parietal epithelial cell	111	0.0144343302990897
+Eraslan,Science,2022	Esophagus	Brown adipocyte/beige cell	99	0.0128738621586476
+Eraslan,Science,2022	Esophagus	Schwann cell	91	0.0118335500650195
+Eraslan,Science,2022	Esophagus	Immune cells-Monocyte	77	0.0100130039011704
+Eraslan,Science,2022	Esophagus	Immune cells-Mast cell	41	0.00533159947984395
+Eraslan,Science,2022	Heart	Fibroblast	1586	0.202554278416347
+Eraslan,Science,2022	Heart	Hepatocyte	2454	0.313409961685824
+Eraslan,Science,2022	Heart	Cardiomyoscyte	1258	0.16066411238825
+Eraslan,Science,2022	Heart	Stellate cell	632	0.0807151979565773
+Eraslan,Science,2022	Heart	Endothelial cell-Endocardial cell	420	0.053639846743295
+Eraslan,Science,2022	Heart	Progenitor cells	773	0.0987228607918263
+Eraslan,Science,2022	Heart	Immune cells-Macrophage	391	0.0499361430395913
+Eraslan,Science,2022	Heart	Smooth muscle cells	118	0.0150702426564496
+Eraslan,Science,2022	Heart	Brown adipocyte/beige cell	103	0.013154533844189
+Eraslan,Science,2022	Heart	Endothelial cell-Global	95	0.0121328224776501
+Eraslan,Science,2022	Lung	Paneth cell	2973	0.345778087927425
+Eraslan,Science,2022	Lung	Hepatocyte	2136	0.248429867411026
+Eraslan,Science,2022	Lung	Immune cells-Macrophage	1082	0.125843219353338
+Eraslan,Science,2022	Lung	Cholangiocyte	739	0.0859502209816236
+Eraslan,Science,2022	Lung	Glomerular parietal epithelial cell	509	0.0591998139102117
+Eraslan,Science,2022	Lung	Immune cells-Global	357	0.0415212840195394
+Eraslan,Science,2022	Lung	Immune cells-Granulocyte	347	0.0403582228425215
+Eraslan,Science,2022	Lung	Cillated cell	260	0.0302395906024657
+Eraslan,Science,2022	Lung	Fibroblast	195	0.0226796929518493
+Eraslan,Science,2022	Prostate	Enteroendocrine cells	3529	0.425899106927347
+Eraslan,Science,2022	Prostate	Progenitor cells	1190	0.143615737388366
+Eraslan,Science,2022	Prostate	Cholangiocyte	1915	0.231112720251026
+Eraslan,Science,2022	Prostate	Smooth muscle cells	709	0.0855660149650012
+Eraslan,Science,2022	Prostate	Endothelial cell-Endocardial cell	442	0.0533429881728216
+Eraslan,Science,2022	Prostate	Fibroblast	258	0.0311368573497466
+Eraslan,Science,2022	Prostate	Immune cells-Macrophage	243	0.0293265749456915
+Eraslan,Science,2022	Muscle	Satellite cell	1103	0.406411201179071
+Eraslan,Science,2022	Muscle	Endothelial cell-lympathic Endothelial cells	894	0.329403095062638
+Eraslan,Science,2022	Muscle	Fibroblast	280	0.103168754605748
+Eraslan,Science,2022	Muscle	Stem cell	186	0.0685335298452469
+Eraslan,Science,2022	Muscle	Stellate cell	160	0.0589535740604274
+Eraslan,Science,2022	Muscle	Hepatocyte	91	0.0335298452468681
+Eraslan,Science,2022	Skin	Brown adipocyte/beige cell	48	0.335664335664336
+Eraslan,Science,2022	Skin	Endothelial cell-Endocardial cell	28	0.195804195804196
+Eraslan,Science,2022	Skin	Cholangiocyte	27	0.188811188811189
+Eraslan,Science,2022	Skin	Endothelial cell-lympathic Endothelial cells	22	0.153846153846154
+Eraslan,Science,2022	Skin	Immune cells-Mast cell	18	0.125874125874126
+Enge,Cell,2017	Pancreas	Alpha cell	492	0.189449364651521
+Enge,Cell,2017	Pancreas	Hepatocyte	415	0.159799768964189
+Enge,Cell,2017	Pancreas	Enteroendocrine cells	906	0.348864073931459
+Enge,Cell,2017	Pancreas	Cholangiocyte	429	0.165190604543704
+Enge,Cell,2017	Pancreas	Fibroblast	152	0.058529072006161
+Enge,Cell,2017	Pancreas	Goblet cell	150	0.0577589526376588
+Enge,Cell,2017	Pancreas	Progenitor cells	53	0.0204081632653061
+Habermann,Sci Adv,2020	Lung	Immune cells-Monocyte	18460	0.151067538482941
+Habermann,Sci Adv,2020	Lung	Kuppfer cells(Macrophage)	17207	0.14081360426197
+Habermann,Sci Adv,2020	Lung	Immune cells-Dendritic cell	15861	0.129798603893713
+Habermann,Sci Adv,2020	Lung	Hepatocyte	11976	0.0980056793538303
+Habermann,Sci Adv,2020	Lung	Cholangiocyte	10246	0.0838482123129046
+Habermann,Sci Adv,2020	Lung	Immune cells-Macrophage	15372	0.125796868990237
+Habermann,Sci Adv,2020	Lung	Immune cells-T cell-Cd8+ T cell	5448	0.0445837459184759
+Habermann,Sci Adv,2020	Lung	Endothelial cell-Endocardial cell	9181	0.0751327774004272
+Habermann,Sci Adv,2020	Lung	Fibroblast	4179	0.0341988755861437
+Habermann,Sci Adv,2020	Lung	Immune cells-NK cell	4157	0.0340188384330221
+Habermann,Sci Adv,2020	Lung	Glomerular parietal epithelial cell	4583	0.037505012398013
+Habermann,Sci Adv,2020	Lung	Immune cells-Granulocyte	2408	0.019705884759855
+Habermann,Sci Adv,2020	Lung	Smooth muscle cells	1641	0.0134291349214793
+Habermann,Sci Adv,2020	Lung	Immune cells-B cell	1478	0.0120952232869874
+Gan,Bone Res,2021	Bone	Erythrocyte	17941	0.35184640426742
+Gan,Bone Res,2021	Bone	Immune cells-Granulocyte	10976	0.215253672216666
+Gan,Bone Res,2021	Bone	Endothelial cell-Vascular endothelial cells	9957	0.195269753485909
+Gan,Bone Res,2021	Bone	Glomerular parietal epithelial cell	6463	0.126747857465043
+Gan,Bone Res,2021	Bone	Enteroendocrine cells	3844	0.0753858524053264
+Gan,Bone Res,2021	Bone	Fibroblast	1810	0.035496460159636
+James,Nat Immu,2020	Large Intestine	Immune cells-B cell	15756	0.670867751000596
+James,Nat Immu,2020	Large Intestine	Immune cells-NK cell	4090	0.174146299923359
+James,Nat Immu,2020	Large Intestine	Immune cells-T cell-Cd8+ T cell	1486	0.0632717363535723
+James,Nat Immu,2020	Large Intestine	Tuft cell	1019	0.043387550029805
+James,Nat Immu,2020	Large Intestine	Cholangiocyte	740	0.0315081325044708
+James,Nat Immu,2020	Large Intestine	Immune cells-Granulocyte	395	0.0168185301881972
+James,Nat Immu,2020	Lymph	Immune cells-B cell	2885	0.355164348147236
+James,Nat Immu,2020	Lymph	Immune cells-NK cell	3047	0.375107718823095
+James,Nat Immu,2020	Lymph	Immune cells-T cell-Cd8+ T cell	1210	0.148959743936969
+James,Nat Immu,2020	Lymph	Type1 pneumocyte	981	0.1207681890927
+Madissoon,Gen Biol,2019	Esophagus	Immune cells-Dendritic cell	6938	0.0877539146492626
+Madissoon,Gen Biol,2019	Esophagus	Fibroblast	4650	0.058814601199059
+Madissoon,Gen Biol,2019	Esophagus	Progenitor cells	27094	0.34269307631985
+Madissoon,Gen Biol,2019	Esophagus	Cholangiocyte	14549	0.184020136095722
+Madissoon,Gen Biol,2019	Esophagus	Immune cells-Granulocyte	17374	0.219751587361817
+Madissoon,Gen Biol,2019	Esophagus	Transient-amplifying (TA) cells	7234	0.0914978118438694
+Madissoon,Gen Biol,2019	Esophagus	Endothelial cell-Global	444	0.00561584579191015
+Madissoon,Gen Biol,2019	Esophagus	Endothelial cell-Endocardial cell	779	0.00985302673850902
+Madissoon,Gen Biol,2019	Lung	Glomerular parietal epithelial cell	4983	0.146373703845137
+Madissoon,Gen Biol,2019	Lung	Immune cells-Granulocyte	4707	0.138266310254678
+Madissoon,Gen Biol,2019	Lung	Immune cells-Macrophage	3152	0.0925887847721999
+Madissoon,Gen Biol,2019	Lung	Immune cells-Monocyte	1775	0.0521399406632788
+Madissoon,Gen Biol,2019	Lung	Immune cells-NK cell	2664	0.0782539729166055
+Madissoon,Gen Biol,2019	Lung	Fibroblast	3617	0.106247980495256
+Madissoon,Gen Biol,2019	Lung	Immune cells-T cell-Cd8+ T cell	4116	0.12090591310989
+Madissoon,Gen Biol,2019	Lung	Transient-amplifying (TA) cells	547	0.0160679141086273
+Madissoon,Gen Biol,2019	Lung	Endothelial cell-Endocardial cell	491	0.014422935698969
+Madissoon,Gen Biol,2019	Lung	Immune cells-B cell	1920	0.0563992597597157
+Madissoon,Gen Biol,2019	Lung	Cillated cell	304	0.00892988279528831
+Madissoon,Gen Biol,2019	Lung	Smooth muscle cells	223	0.00655053902417531
+Madissoon,Gen Biol,2019	Lung	Immune cells-T cell-Global	2865	0.0841582704227007
+Madissoon,Gen Biol,2019	Lung	Immune cells-Mast cell	1397	0.0410363363980848
+Madissoon,Gen Biol,2019	Lung	Endothelial cell-Global	851	0.0249977969039156
+Madissoon,Gen Biol,2019	Lung	Stellate cell	431	0.0126604588314778
+Madissoon,Gen Biol,2019	Spleen	Immune cells-B cell	18301	0.462555288765323
+Madissoon,Gen Biol,2019	Spleen	Immune cells-T cell-Cd4 T cell	2531	0.0639706811575888
+Madissoon,Gen Biol,2019	Spleen	Immune cells-T cell-Cd8+ T cell	1351	0.0341463414634146
+Madissoon,Gen Biol,2019	Spleen	Immune cells-NK cell	6003	0.151725009478074
+Madissoon,Gen Biol,2019	Spleen	Immune cells-T cell-Global	5691	0.143839251864021
+Madissoon,Gen Biol,2019	Spleen	Immune cells-Granulocyte	2545	0.0643245292556553
+Madissoon,Gen Biol,2019	Spleen	Transient-amplifying (TA) cells	467	0.0118033615569316
+Madissoon,Gen Biol,2019	Spleen	Immune cells-Macrophage	261	0.00659673954252496
+Madissoon,Gen Biol,2019	Spleen	Immune cells-Plasma cell	2415	0.0610387969164666
+Luo,Nat Aging,2022 (young-frail)	Blood	Immune cells-T cell-Cd4 T cell	6767	0.19110420785089
+Luo,Nat Aging,2022 (young-frail)	Blood	Immune cells-Granulocyte	9655	0.272663089522734
+Luo,Nat Aging,2022 (young-frail)	Blood	Immune cells-T cell-Cd8+ T cell	6582	0.185879695001412
+Luo,Nat Aging,2022 (young-frail)	Blood	Immune cells-NK cell	7668	0.216548997458345
+Luo,Nat Aging,2022 (young-frail)	Blood	Immune cells-B cell	3305	0.0933352160406665
+Luo,Nat Aging,2022 (young-frail)	Blood	Hepatocyte	843	0.0238068342276193
+Luo,Nat Aging,2022 (young-frail)	Blood	Fibroblast	590	0.0166619598983338
+Luo,Nat Aging,2022 (young-healthyOld)	Blood	Immune cells-Granulocyte	19526	0.293880376870052
+Luo,Nat Aging,2022 (young-healthyOld)	Blood	Immune cells-T cell-Cd8+ T cell	20381	0.306748743264802
+Luo,Nat Aging,2022 (young-healthyOld)	Blood	Immune cells-T cell-Cd4 T cell	9155	0.13778935010987
+Luo,Nat Aging,2022 (young-healthyOld)	Blood	Immune cells-NK cell	9842	0.148129195388459
+Luo,Nat Aging,2022 (young-healthyOld)	Blood	Immune cells-B cell	4344	0.0653803317178893
+Luo,Nat Aging,2022 (young-healthyOld)	Blood	Hepatocyte	1540	0.0231781102314801
+Luo,Nat Aging,2022 (young-healthyOld)	Blood	Endothelial cell-lympathic Endothelial cells	843	0.0126877577435959
+Luo,Nat Aging,2022 (young-healthyOld)	Blood	Endothelial cell-Global	811	0.0122061346738509
+Pappalardo,Sci Immu,2020  (MS5)	Blood	Immune cells-T cell-Global	6588	0.215688842325825
+Pappalardo,Sci Immu,2020  (MS5)	Blood	Immune cells-NK cell	7631	0.249836301728654
+Pappalardo,Sci Immu,2020  (MS5)	Blood	Immune cells-T cell-Cd8+ T cell	7012	0.229570455735987
+Pappalardo,Sci Immu,2020  (MS5)	Blood	Immune cells-Granulocyte	3964	0.129779989523311
+Pappalardo,Sci Immu,2020  (MS5)	Blood	Immune cells-B cell	4076	0.133446830801467
+Pappalardo,Sci Immu,2020  (MS5)	Blood	Hepatocyte	735	0.0240636458878994
+Pappalardo,Sci Immu,2020  (MS5)	Blood	Endothelial cell-Global	538	0.017613933996857
+Pappalardo,Sci Immu,2020  (MS5)	CSF	Immune cells-NK cell	11550	0.529233870967742
+Pappalardo,Sci Immu,2020  (MS5)	CSF	Immune cells-Granulocyte	4039	0.185071480938416
+Pappalardo,Sci Immu,2020  (MS5)	CSF	Immune cells-T cell-Cd8+ T cell	4765	0.218337609970674
+Pappalardo,Sci Immu,2020  (MS5)	CSF	Hepatocyte	786	0.0360153958944282
+Pappalardo,Sci Immu,2020  (MS5)	CSF	Immune cells-Macrophage	346	0.0158541055718475
+Pappalardo,Sci Immu,2020  (MS5)	CSF	Immune cells-B cell	338	0.0154875366568915
+Pappalardo,Sci Immu,2020  (healthy6)	Blood	Immune cells-T cell-Global	12509	0.409754979035639
+Pappalardo,Sci Immu,2020  (healthy6)	Blood	Immune cells-T cell-Cd8+ T cell	6445	0.211117662473795
+Pappalardo,Sci Immu,2020  (healthy6)	Blood	Immune cells-Granulocyte	3362	0.110128406708595
+Pappalardo,Sci Immu,2020  (healthy6)	Blood	Immune cells-NK cell	3887	0.127325733752621
+Pappalardo,Sci Immu,2020  (healthy6)	Blood	Immune cells-B cell	2462	0.0806472746331237
+Pappalardo,Sci Immu,2020  (healthy6)	Blood	Hepatocyte	863	0.0282691299790356
+Pappalardo,Sci Immu,2020  (healthy6)	Blood	Endothelial cell-Global	664	0.0217505241090147
+Pappalardo,Sci Immu,2020  (healthy6)	Blood	Distal tubule epithelial cell	336	0.0110062893081761
+Pappalardo,Sci Immu,2020  (healthy6)	CSF	Immune cells-T cell-Cd8+ T cell	2361	0.249287298067786
+Pappalardo,Sci Immu,2020  (healthy6)	CSF	Immune cells-NK cell	3688	0.389399218667511
+Pappalardo,Sci Immu,2020  (healthy6)	CSF	Immune cells-Granulocyte	2064	0.217928413050364
+Pappalardo,Sci Immu,2020  (healthy6)	CSF	Immune cells-Macrophage	889	0.0938654841093866
+Pappalardo,Sci Immu,2020  (healthy6)	CSF	Immune cells-Monocyte	469	0.049519586104952

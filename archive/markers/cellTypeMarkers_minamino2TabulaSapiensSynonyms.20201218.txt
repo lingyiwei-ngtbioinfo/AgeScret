@@ -1,0 +1,180 @@
+#cell type	katsuumi	TabulaSapiens(human)	bold_flag	submarker_flag	main_category	celltype	subset	subset2	reference
+Endothelial cell-Global	Pecam1	PECAM1	*		Cardiovascular system	Endothelial cell	(Global)		in-house data
+Endothelial cell-Global	Kdr	KDR	*		Cardiovascular system	Endothelial cell	(Global)		in-house data
+Endothelial cell-Global	Cdh5	CDH5	*		Cardiovascular system	Endothelial cell	(Global)		in-house data
+Endothelial cell-Global	Nrp1	NRP1			Cardiovascular system	Endothelial cell	(Global)		in-house data
+Endothelial cell-Global	Icam1	ICAM1		*	Cardiovascular system	Endothelial cell	(Global)		in-house data
+Endothelial cell-Vascular endothelial cells	C1qtnf9	C1QTNF9			Cardiovascular system	Endothelial cell	Vascular endothelial cells		Circulation. 2020 Oct 13;142(15):1448-1463.
+Endothelial cell-Vascular endothelial cells	Rgcc	RGCC			Cardiovascular system	Endothelial cell	Vascular endothelial cells		Circulation. 2020 Oct 13;142(15):1448-1463.
+Endothelial cell-lympathic Endothelial cells	Ccl21a	CCL21			Cardiovascular system	Endothelial cell	lympathic Endothelial cells		Circulation. 2020 Oct 13;142(15):1448-1463.
+Endothelial cell-lympathic Endothelial cells	Mmrn1	MMRN1			Cardiovascular system	Endothelial cell	lympathic Endothelial cells		Circulation. 2020 Oct 13;142(15):1448-1463.
+Endothelial cell-lympathic Endothelial cells	Lyve1	LYVE1			Cardiovascular system	Endothelial cell	lympathic Endothelial cells		Circulation. 2020 Oct 13;142(15):1448-1463.
+Endothelial cell-Endocardial cell	Vwf	VWF			Cardiovascular system	Endothelial cell	Endocardial cell		Circulation. 2020 Oct 13;142(15):1448-1463.
+Endothelial cell-Endocardial cell	Plvap	PLVAP			Cardiovascular system	Endothelial cell	Endocardial cell		Circulation. 2020 Oct 13;142(15):1448-1463.
+Endothelial cell-Endocardial cell	Npr3	NPR3			Cardiovascular system	Endothelial cell	Endocardial cell		Circulation. 2020 Oct 13;142(15):1448-1463.
+Endothelial cell-Endocardial cell	Vwf	VWF		*	Cardiovascular system	Endothelial cell	Endocardial cell		Circulation. 2020 Oct 13;142(15):1448-1463.
+Pericyte	Vtn	VTN			Cardiovascular system	Pericyte			Circulation. 2020 Oct 13;142(15):1448-1463.
+Pericyte	Kcnj8	KCNJ8			Cardiovascular system	Pericyte			Circulation. 2020 Oct 13;142(15):1448-1463.
+Pericyte	Abcc9	ABCC9			Cardiovascular system	Pericyte			Circulation. 2020 Oct 13;142(15):1448-1463.
+Pericyte	Pdgfrb	PDGFRB		*	Cardiovascular system	Pericyte			Circulation. 2020 Oct 13;142(15):1448-1463.
+Cardiomyoscyte	Myh6	MYH6	*		Cardiovascular system	Cardiomyoscyte			Circulation. 2020 Oct 13;142(15):1448-1463.
+Cardiomyoscyte	Ttn	TTN			Cardiovascular system	Cardiomyoscyte			Circulation. 2020 Oct 13;142(15):1448-1463.
+Cardiomyoscyte	Tnnc	TNNC1			Cardiovascular system	Cardiomyoscyte			Circulation. 2020 Oct 13;142(15):1448-1463.
+Cardiomyoscyte	Tnni2	TNNI2			Cardiovascular system	Cardiomyoscyte			Circulation. 2020 Oct 13;142(15):1448-1463.
+Smooth muscle cells	Myh11	MYH11	*		Cardiovascular system	Smooth muscle cells			Circulation. 2020 Oct 13;142(15):1448-1463.
+Smooth muscle cells	Acta2	ACTA2			Cardiovascular system	Smooth muscle cells			Circulation. 2020 Oct 13;142(15):1448-1463.
+Epicardial cell	Msln	MSLN			Cardiovascular system	Epicardial cell			Circulation. 2020 Oct 13;142(15):1448-1463.
+Epicardial cell	Upk3b	UPK3B			Cardiovascular system	Epicardial cell			Circulation. 2020 Oct 13;142(15):1448-1463.
+Epicardial cell	Fmod	FMOD		*	Cardiovascular system	Epicardial cell			Circulation. 2020 Oct 13;142(15):1448-1463.
+Immune cells-Global	Ptprc	PTPRC	*		Immune system	Immune cells	(Global)		
+Immune cells-Monocyte	Cd14	CD14	*		Immune system	Immune cells	Monocyte		
+Immune cells-Macrophage	Lyz2	LYZ	*		Immune system	Immune cells	Macrophage		in-house data
+Immune cells-Macrophage	Adgre1	ADGRE1	*		Immune system	Immune cells	Macrophage		in-house data
+Immune cells-Macrophage	Csf1r	CSF1R	*		Immune system	Immune cells	Macrophage		in-house data
+Immune cells-Macrophage	Fcgr1	FCGR1A			Immune system	Immune cells	Macrophage		in-house data
+Immune cells-Macrophage	C1qa	C1QA			Immune system	Immune cells	Macrophage		in-house data
+Immune cells-Macrophage	C1qb	C1QB			Immune system	Immune cells	Macrophage		in-house data
+Immune cells-Macrophage	Cd11b	ITGAM		*	Immune system	Immune cells	Macrophage		in-house data
+Immune cells-Granulocyte	S100a9	S100A9	*		Immune system	Immune cells	Granulocyte		in-house data
+Immune cells-Granulocyte	Slpi	SLPI			Immune system	Immune cells	Granulocyte		in-house data
+Immune cells-Granulocyte	Sell	SELL			Immune system	Immune cells	Granulocyte		in-house data
+Immune cells-Granulocyte	Ly6g	LY6G			Immune system	Immune cells	Granulocyte		in-house data
+Immune cells-Granulocyte	Retnlg	RETNLG			Immune system	Immune cells	Granulocyte		in-house data
+Immune cells-Granulocyte	Cd11b	ITGAM		*	Immune system	Immune cells	Granulocyte		in-house data
+Immune cells-Eosinophil	Cxcr2	CXCR2			Immune system	Immune cells	Eosinophil		in-house data
+Immune cells-Eosinophil	Il5ra	IL5RA			Immune system	Immune cells	Eosinophil		in-house data
+Immune cells-Basophil	Il3ra	IL3RA			Immune system	Immune cells	Basophil		
+Immune cells-Basophil	Fcer1a	FCER1A		*	Immune system	Immune cells	Basophil		
+Immune cells-Basophil	Fcer1g	FCER1G		*	Immune system	Immune cells	Basophil		
+Immune cells-Basophil	Cpa3	CPA3		*	Immune system	Immune cells	Basophil		
+Immune cells-Dendritic cell	Cd24a	CD24			Immune system	Immune cells	Dendritic cell
+Immune cells-Dendritic cell	Cd209a	CLEC4M			Immune system	Immune cells	Dendritic cell
+Immune cells-T cell-Global	Cd3e	CD3E	*		Immune system	Immune cells	T cell		in-house data, Science. 2018 May 18;360(6390):758-763.
+Immune cells-T cell-Global	Cd3g	CD3G	*		Immune system	Immune cells	T cell		in-house data, Science. 2018 May 18;360(6390):758-764.
+Immune cells-T cell-Global	Cd28	CD28			Immune system	Immune cells	T cell		in-house data, Science. 2018 May 18;360(6390):758-765.
+Immune cells-T cell-Cd4 T cell	Cd4	CD4	*		Immune system	Immune cells	T cell	Cd4 T cell	in-house data
+Immune cells-T cell-Cd8+ T cell	Cd8a	CD8A	*		Immune system	Immune cells	T cell	Cd8+ T cell	in-house data
+Immune cells-T cell-Cd8+ T cell	Cd8b	CD8B	*		Immune system	Immune cells	T cell	Cd8+ T cell	in-house data
+Immune cells-NK cell	Klrb1	KLRB1	*		Immune system	Immune cells	NK cell		in-house data, Science. 2018 May 18;360(6390):758-763.
+Immune cells-NK cell	Klrk1	KLRK1	*		Immune system	Immune cells	NK cell		in-house data, Science. 2018 May 18;360(6390):758-763.
+Immune cells-NK cell	Ncr1	NCR1			Immune system	Immune cells	NK cell		in-house data, Science. 2018 May 18;360(6390):758-763.
+Immune cells-NK cell	Gzma	GZMA			Immune system	Immune cells	NK cell		in-house data, Science. 2018 May 18;360(6390):758-763.
+Immune cells-NK cell	Nkg7	NKG7			Immune system	Immune cells	NK cell		in-house data, Science. 2018 May 18;360(6390):758-763.
+Immune cells-B cell	Cd19	CD19	*		Immune system	Immune cells	B cell		Circulation. 2020 Oct 13;142(15):1448-1463., Science. 2018 May 18;360(6390):758-763.
+Immune cells-B cell	Igkc	IGKC	*		Immune system	Immune cells	B cell		Circulation. 2020 Oct 13;142(15):1448-1463., Science. 2018 May 18;360(6390):758-763.
+Immune cells-B cell	Ighd	IGHD	*		Immune system	Immune cells	B cell		Circulation. 2020 Oct 13;142(15):1448-1463., Science. 2018 May 18;360(6390):758-763.
+Immune cells-B cell	Cd79a	CD79A	*		Immune system	Immune cells	B cell		Circulation. 2020 Oct 13;142(15):1448-1463., Science. 2018 May 18;360(6390):758-763.
+Immune cells-B cell	Cd79b	CD79B			Immune system	Immune cells	B cell		Circulation. 2020 Oct 13;142(15):1448-1463., Science. 2018 May 18;360(6390):758-763.
+Immune cells-B cell	Sell	SELL		*	Immune system	Immune cells	B cell		Circulation. 2020 Oct 13;142(15):1448-1463., Science. 2018 May 18;360(6390):758-763.
+Immune cells-Plasma cell	Mzb1	MZB1			Immune system	Immune cells	Plasma cell		Nat Commun. 2019 Feb 27;10(1):963.
+Immune cells-Mast cell	Kit	KIT			Immune system	Immune cells	Mast cell		
+Immune cells-Mast cell	Tpsab	TPSAB1			Immune system	Immune cells	Mast cell
+Immune cells-Mast cell	Fcer1a	FCER1A		*	Immune system	Immune cells	Mast cell		
+Immune cells-Mast cell	Fcer1g	FCER1G		*	Immune system	Immune cells	Mast cell		
+Immune cells-Mast cell	Cpa3	CPA3		*	Immune system	Immune cells	Mast cell		
+Erythrocyte	Hba-a1	HBA1	*		Immune system	Erythrocyte			in-house data
+Erythrocyte	Hbb-b1	HBB	*		Immune system	Erythrocyte			in-house data
+Erythrocyte	Ly76	LY76	*		Immune system	Erythrocyte			in-house data
+Type1 pneumocyte	Rtkn2	RTKN2			Lung	Type1 pneumocyte			Nat Commun. 2019 Feb 27;10(1):963.
+Type2 pneumocyte	Sftpd	SFTPD			Lung	Type2 pneumocyte			Nat Commun. 2019 Feb 27;10(1):963.
+Club cell	Scgb1a1	SCGB1A1			Lung	Club cell			Nat Commun. 2019 Feb 27;10(1):963.
+Cillated cell	Foxj1	FOXJ1			Lung	Cillated cell			Nat Commun. 2019 Feb 27;10(1):963.
+Mesothelial cell	Msln	MSLN			Lung	Mesothelial cell			Nat Commun. 2019 Feb 27;10(1):963.
+Mesothelial cell	Dcn	DCN		*	Lung	Mesothelial cell			Nat Commun. 2019 Feb 27;10(1):963.
+Goblet cell	Scgb1a1	SCGB1A1			Lung	Goblet cell			Nat Commun. 2019 Feb 27;10(1):963.
+Goblet cell	Bpifb1	BPIFB1		*	Lung	Goblet cell			Nat Commun. 2019 Feb 27;10(1):963.
+Enterocyte cells	Mttp	MTTP			Intestin-colon	Enterocyte cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Enterocyte cells	Vln1	VIL1		*	Intestin-colon	Enterocyte cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Progenitor cells	Sox9	SOX9			Intestin-colon	Progenitor cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Progenitor cells	Cdk6	CDK6			Intestin-colon	Progenitor cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Progenitor cells	Muc4	MUC4			Intestin-colon	Progenitor cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Progenitor cells	Fabp5	FABP5			Intestin-colon	Progenitor cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Progenitor cells	Pla2g2a	PLA2G2A			Intestin-colon	Progenitor cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Progenitor cells	Lcn2	MMP9			Intestin-colon	Progenitor cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Progenitor cells	Vln1	VIL1		*	Intestin-colon	Progenitor cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Transient-amplifying (TA) cells	Ki67	MKI67			Intestin-colon	Transient-amplifying (TA) cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Transient-amplifying (TA) cells	Pcna	PCNA			Intestin-colon	Transient-amplifying (TA) cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Transient-amplifying (TA) cells	Top2a	TOP2A			Intestin-colon	Transient-amplifying (TA) cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Transient-amplifying (TA) cells	Ccna2	CCNA2			Intestin-colon	Transient-amplifying (TA) cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Transient-amplifying (TA) cells	Mcm5	MCM5			Intestin-colon	Transient-amplifying (TA) cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Stem cell	Lgr5	LGR5	*		Intestin-colon	Stem cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Stem cell	Rgmb	RGMB			Intestin-colon	Stem cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Stem cell	Smoc2	SMOC2			Intestin-colon	Stem cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Stem cell	Ascl2	ASCL2			Intestin-colon	Stem cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Paneth cell	Lyz1	LYZ			Intestin-colon	Paneth cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Paneth cell	Lyz2	LYZ			Intestin-colon	Paneth cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Paneth cell	Ca7	CA7			Intestin-colon	Paneth cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Paneth cell	Spib	SPIB			Intestin-colon	Paneth cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Paneth cell	Ca4	CA4			Intestin-colon	Paneth cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Paneth cell	Fkbp1a	FKBP1A			Intestin-colon	Paneth cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Paneth cell	Vln1	VIL1		*	Intestin-colon	Paneth cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Goblet cell	Ang4	ANGPT4			Intestin-colon	Goblet cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Goblet cell	Clca1	CLCA1			Intestin-colon	Goblet cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Goblet cell	Ffar4	FFAR4			Intestin-colon	Goblet cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Goblet cell	Tff3	TFF3			Intestin-colon	Goblet cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Goblet cell	Spink4	SPINK4			Intestin-colon	Goblet cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Enteroendocrine cells	Chga	CHGA			Intestin-colon	Enteroendocrine cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Enteroendocrine cells	Chgb	CHGB			Intestin-colon	Enteroendocrine cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Enteroendocrine cells	Cpe	CPE			Intestin-colon	Enteroendocrine cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Enteroendocrine cells	Neurod1	NEUROD1			Intestin-colon	Enteroendocrine cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Enteroendocrine cells	Pyy	PYY			Intestin-colon	Enteroendocrine cells			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Tuft cell	Rac2	RAC2			Intestin-colon	Tuft cell			J Exp Med. 2020 Feb 3;217(2):e20191130.
+Hepatocyte	Alb	ALB	*		Liver	Hepatocyte			Hum Gene Ther. 2020 May;31(9-10):590-604
+Hepatocyte	Ttr	TTN	*		Liver	Hepatocyte			Hum Gene Ther. 2020 May;31(9-10):590-604
+Hepatocyte	Tat	ATAT1			Liver	Hepatocyte			Hum Gene Ther. 2020 May;31(9-10):590-604
+Stellate cell	Des	DES	*		Liver	Stellate cell			Hum Gene Ther. 2020 May;31(9-10):590-604
+Stellate cell	Lrat	LRAT			Liver	Stellate cell			Hum Gene Ther. 2020 May;31(9-10):590-604
+Stellate cell	Reln	RELN			Liver	Stellate cell			Hum Gene Ther. 2020 May;31(9-10):590-604
+Kuppfer cells(Macrophage)	Clec4f	CLEC4F	*		Liver	Kuppfer cells(Macrophage)			Hum Gene Ther. 2020 May;31(9-10):590-604
+Kuppfer cells(Macrophage)	C1qa	C1QA			Liver	Kuppfer cells(Macrophage)			Hum Gene Ther. 2020 May;31(9-10):590-604
+Kuppfer cells(Macrophage)	Csf1r	CSF1R			Liver	Kuppfer cells(Macrophage)			Hum Gene Ther. 2020 May;31(9-10):590-604
+Cholangiocyte	Krt19	KRT19	*		Liver	Cholangiocyte			Hum Gene Ther. 2020 May;31(9-10):590-604
+Cholangiocyte	Epcam	EPCAM			Liver	Cholangiocyte			Hum Gene Ther. 2020 May;31(9-10):590-604
+Cholangiocyte	Sox9	SOX9			Liver	Cholangiocyte			Hum Gene Ther. 2020 May;31(9-10):590-604
+Glomerular parietal epithelial cell	Krt8	KRT8	*		Kidney	Glomerular parietal epithelial cell			Sci Data. 2020 Jan 2;7(1):4.
+Glomerular parietal epithelial cell	Krt18	KRT18	*		Kidney	Glomerular parietal epithelial cell			Sci Data. 2020 Jan 2;7(1):4.
+Glomerular parietal epithelial cell	Cd24a	CD24		*	Kidney	Glomerular parietal epithelial cell			Sci Data. 2020 Jan 2;7(1):4.
+Podocyte	Nphs1	NPHS1	*		Kidney	Podocyte			Science. 2018 May 18;360(6390):758-763.
+Podocyte	Nphs2	NPHS2	*		Kidney	Podocyte			Science. 2018 May 18;360(6390):758-763.
+Proximal tubule epithelial cell	Slc13a3	SLC13A3	*		Kidney	Proximal tubule epithelial cell			Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Proximal tubule epithelial cell	Slc34a1	SLC34A1	*		Kidney	Proximal tubule epithelial cell			Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Proximal tubule epithelial cell	Slc5a2	SLC5A2	*		Kidney	Proximal tubule epithelial cell			Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Proximal tubule epithelial cell	Slc27a2	SLC27A2			Kidney	Proximal tubule epithelial cell			Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Proximal tubule epithelial cell	Lrp	MVP			Kidney	Proximal tubule epithelial cell			Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Ascending loop of Henle epithelial cell	Slc12a1	SLC12A1	*		Kidney	Ascending loop of Henle epithelial cell			Science. 2018 May 18;360(6390):758-763.
+Ascending loop of Henle epithelial cell	Umod	UMOD		*	Kidney	Ascending loop of Henle epithelial cell			Science. 2018 May 18;360(6390):758-763.
+Distal tubule epithelial cell	Slc12a3	SLC12A3	*		Kidney	Distal tubule epithelial cell			Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Distal tubule epithelial cell	Pvalb	PVALB			Kidney	Distal tubule epithelial cell			Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Distal tubule epithelial cell	Defb1	DEFB1			Kidney	Distal tubule epithelial cell			Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Distal tubule epithelial cell	Umod	UMOD		*	Kidney	Distal tubule epithelial cell			Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Collecting duct cell-Global	Rhbg	RHBG			Kidney	Collecting duct cell			Science. 2018 May 18;360(6390):758-763.
+Collecting duct cell-Collecting duct principle cell	Aqp2	AQP2			Kidney	Collecting duct cell	Collecting duct principle cell		Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Collecting duct cell-Collecting duct principle cell	Cldn8	CLDN8			Kidney	Collecting duct cell	Collecting duct principle cell		Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Collecting duct cell-Collecting duct intercalated cell	Tmem213	TMEM213			Kidney	Collecting duct cell	Collecting duct intercalated cell		Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Collecting duct cell-Collecting duct intercalated cell	Atpv1g3	ATP6V1G3		*	Kidney	Collecting duct cell	Collecting duct intercalated cell		Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Collecting duct cell-Collecting duct intercalated cell	Atpv0d2	ATP6V0D2		*	Kidney	Collecting duct cell	Collecting duct intercalated cell		Sci Data. 2020 Jan 2;7(1):4., Science. 2018 May 18;360(6390):758-763.
+Collecting duct cell-Collecting duct transitional cell	Insrr	INSRR			Kidney	Collecting duct cell	Collecting duct transitional cell		Science. 2018 May 18;360(6390):758-763.
+Collecting duct cell-Collecting duct transitional cell	Atpv1g3	ATP6V1G3		*	Kidney	Collecting duct cell	Collecting duct transitional cell		Science. 2018 May 18;360(6390):758-763.
+Collecting duct cell-Collecting duct transitional cell	Atpv0d2	ATP6V0D2		*	Kidney	Collecting duct cell	Collecting duct transitional cell		Science. 2018 May 18;360(6390):758-763.
+Alpha cell	Gcg	GCG			pancreas	Alpha cell			
+Beta cell	Ins1	IRX3			pancreas	Beta cell
+Delta cell	Sst	SST			pancreas	Delta cell			
+Fibroblast	Col1a1	COL1A1	*		Mesenchymal	Fibroblast			in-house data, Science. 2018 May 18;360(6390):758-763.
+Fibroblast	Col1a2	COL1A2	*		Mesenchymal	Fibroblast			in-house data, Science. 2018 May 18;360(6390):758-763.
+Fibroblast	Col1a3	COL3A1			Mesenchymal	Fibroblast			in-house data, Science. 2018 May 18;360(6390):758-763.
+Fibroblast	Gsn	GSN			Mesenchymal	Fibroblast			in-house data, Science. 2018 May 18;360(6390):758-763.
+Fibroblast	S100a4	S100A4			Mesenchymal	Fibroblast			in-house data, Science. 2018 May 18;360(6390):758-763.
+White adipocyte	Lep	LEP			Mesenchymal	White adipocyte			
+White adipocyte	Hoxc8	HOXC8			Mesenchymal	White adipocyte			
+White adipocyte	Hoxc9	HOXC9			Mesenchymal	White adipocyte			
+Brown adipocyte/beige cell	Ucp1	UCP1	*		Mesenchymal	Brown adipocyte/beige cell			
+Brown adipocyte/beige cell	Prdm16	PRDM16			Mesenchymal	Brown adipocyte/beige cell			
+Brown adipocyte/beige cell	Cidea	CIDEA			Mesenchymal	Brown adipocyte/beige cell			
+Satellite cell	Pax7	PAX7	*		Skeletal muscle	Satellite cell			
+Satellite cell	Itga7	ITGA7			Skeletal muscle	Satellite cell			
+Myoblast	Myf5	MYF5			Skeletal muscle	Myoblast			
+Myoblast	Myod1	MYOD1			Skeletal muscle	Myoblast			
+Myocyte	Myog	MYOG			Skeletal muscle	Myocyte			
+FAP cell	Pdgfra	PDGFRA			Skeletal muscle	FAP cell			
+Schwann cell	Kcna1	KCNA1			Neuronal system	Schwann cell			Circulation. 2020 Oct 13;142(15):1448-1463.
+Schwann cell	Plp1	PLP1			Neuronal system	Schwann cell			Circulation. 2020 Oct 13;142(15):1448-1463.

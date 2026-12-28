@@ -1,0 +1,109 @@
+study	tissue1	ageGrp	Freq
+Luo,Nat Aging,2022 (young-frail)	Blood	Frail	0.522293168178455
+Luo,Nat Aging,2022 (young-frail)	Blood	Young	0.477706831821545
+Luo,Nat Aging,2022 (young-healthyOld)	Blood	Old	0.744645943808045
+Luo,Nat Aging,2022 (young-healthyOld)	Blood	Young	0.255354056191955
+TSC,Science,2022	Bladder	Old	0.600675186882083
+TSC,Science,2022	Blood	Old	0.574281111165357
+TSC,Science,2022	Bone Marrow	Old	0.305105617126077
+TSC,Science,2022	Breast	Old	0
+TSC,Science,2022	Eye	Old	0
+TSC,Science,2022	Fat	Old	0
+TSC,Science,2022	Heart	Old	1
+TSC,Science,2022	Kidney	Old	1
+TSC,Science,2022	Large Intestine	Old	0.0272047154840172
+TSC,Science,2022	Liver	Old	0.0765124555160142
+TSC,Science,2022	Lung	Old	0.698292469352014
+TSC,Science,2022	Lymph	Old	0.321968260846016
+TSC,Science,2022	Muscle	Old	0.607488572196827
+TSC,Science,2022	Pancreas	Old	0
+TSC,Science,2022	Prostate	Old	0
+TSC,Science,2022	Salivary Gland	Old	0.349074841204087
+TSC,Science,2022	Skin	Old	0
+TSC,Science,2022	Small Intestine	Old	0.0177697656451198
+TSC,Science,2022	Spleen	Old	0.410404205183977
+TSC,Science,2022	Thymus	Old	0.357879339255771
+TSC,Science,2022	Tongue	Old	0.545718816067653
+TSC,Science,2022	Trachea	Old	1
+TSC,Science,2022	Uterus	Old	0
+TSC,Science,2022	Vasculature	Old	0.574844861510519
+TSC,Science,2022	Bladder	Young	0.399324813117917
+TSC,Science,2022	Blood	Young	0.425718888834643
+TSC,Science,2022	Bone Marrow	Young	0.694894382873922
+TSC,Science,2022	Breast	Young	1
+TSC,Science,2022	Eye	Young	1
+TSC,Science,2022	Fat	Young	1
+TSC,Science,2022	Heart	Young	0
+TSC,Science,2022	Kidney	Young	0
+TSC,Science,2022	Large Intestine	Young	0.972795284515983
+TSC,Science,2022	Liver	Young	0.923487544483986
+TSC,Science,2022	Lung	Young	0.301707530647986
+TSC,Science,2022	Lymph	Young	0.678031739153984
+TSC,Science,2022	Muscle	Young	0.392511427803173
+TSC,Science,2022	Pancreas	Young	1
+TSC,Science,2022	Prostate	Young	1
+TSC,Science,2022	Salivary Gland	Young	0.650925158795913
+TSC,Science,2022	Skin	Young	1
+TSC,Science,2022	Small Intestine	Young	0.98223023435488
+TSC,Science,2022	Spleen	Young	0.589595794816023
+TSC,Science,2022	Thymus	Young	0.642120660744229
+TSC,Science,2022	Tongue	Young	0.454281183932347
+TSC,Science,2022	Trachea	Young	0
+TSC,Science,2022	Uterus	Young	1
+TSC,Science,2022	Vasculature	Young	0.425155138489481
+Conda,Science,2022	Blood	Old	0.705811783524393
+Conda,Science,2022	Bone Marrow	Old	0.670752404299453
+Conda,Science,2022	Large Intestine	Old	0.976744186046512
+Conda,Science,2022	Liver	Old	0.648791985857395
+Conda,Science,2022	Lung	Old	0.550112493101838
+Conda,Science,2022	Lymph	Old	0.441907109054442
+Conda,Science,2022	Muscle	Old	0.977363515312916
+Conda,Science,2022	Omentum	Old	0.397872340425532
+Conda,Science,2022	Small Intestine	Old	0.701036281660883
+Conda,Science,2022	Spleen	Old	0.496471868464455
+Conda,Science,2022	Blood	Young	0.294188216475607
+Conda,Science,2022	Bone Marrow	Young	0.329247595700547
+Conda,Science,2022	Large Intestine	Young	0.0232558139534884
+Conda,Science,2022	Liver	Young	0.351208014142605
+Conda,Science,2022	Lung	Young	0.449887506898162
+Conda,Science,2022	Lymph	Young	0.558092890945558
+Conda,Science,2022	Muscle	Young	0.0226364846870839
+Conda,Science,2022	Omentum	Young	0.602127659574468
+Conda,Science,2022	Small Intestine	Young	0.298963718339117
+Conda,Science,2022	Spleen	Young	0.503528131535545
+Eraslan,Science,2022	Breast	Old	0
+Eraslan,Science,2022	Heart	Old	0.679848501726635
+Eraslan,Science,2022	Lung	Old	0.592822904521311
+Eraslan,Science,2022	Muscle	Old	0.803984575835476
+Eraslan,Science,2022	Prostate	Old	0.558833860203723
+Eraslan,Science,2022	Skin	Old	0.948369565217391
+Eraslan,Science,2022	Breast	Young	1
+Eraslan,Science,2022	Heart	Young	0.320151498273365
+Eraslan,Science,2022	Lung	Young	0.407177095478689
+Eraslan,Science,2022	Muscle	Young	0.196015424164524
+Eraslan,Science,2022	Prostate	Young	0.441166139796277
+Eraslan,Science,2022	Skin	Young	0.0516304347826087
+Enge,Cell,2017	Pancreas	Old	0.402122641509434
+Enge,Cell,2017	Pancreas	Young	0.597877358490566
+Habermann,Sci Adv,2020	Lung	Old	0.492439356514029
+Habermann,Sci Adv,2020	Lung	Young	0.507560643485971
+Gan,Bone Res,2021	Bone	Old	0.836644190400029
+Gan,Bone Res,2021	Bone	Young	0.163355809599971
+James,Nat Immu,2020	Large Intestine	Old	0.81737843725595
+James,Nat Immu,2020	Lymph	Old	0.844681366610128
+James,Nat Immu,2020	Large Intestine	Young	0.18262156274405
+James,Nat Immu,2020	Lymph	Young	0.155318633389872
+Madissoon,Gen Biol,2019	Esophagus	Old	0.508436416989198
+Madissoon,Gen Biol,2019	Lung	Old	0.760096601489758
+Madissoon,Gen Biol,2019	Spleen	Old	0.15848765047479
+Madissoon,Gen Biol,2019	Esophagus	Young	0.491563583010802
+Madissoon,Gen Biol,2019	Lung	Young	0.239903398510242
+Madissoon,Gen Biol,2019	Spleen	Young	0.84151234952521
+Pappalardo,Sci Immu,2020 (healthy6)	Blood	Old	0.478040277648084
+Pappalardo,Sci Immu,2020 (healthy6)	CSF	Old	0.795817958179582
+Pappalardo,Sci Immu,2020 (healthy6)	Blood	Young	0.521959722351916
+Pappalardo,Sci Immu,2020 (healthy6)	CSF	Young	0.204182041820418
+Pappalardo,Sci Immu,2020 (MS5)	Blood	Old	0.381286251513799
+Pappalardo,Sci Immu,2020 (MS5)	CSF	Old	0.404108992774441
+Pappalardo,Sci Immu,2020 (MS5)	Blood	Young	0.618713748486201
+Pappalardo,Sci Immu,2020 (MS5)	CSF	Young	0.595891007225559

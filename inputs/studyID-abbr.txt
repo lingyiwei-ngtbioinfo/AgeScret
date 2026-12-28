@@ -1,0 +1,11 @@
+title	studyID	abbr
+Single cell transcriptome analysis of human pancreas reveals transcriptional signatures of aging and somatic mutation patterns	3.human_GSE81547	"Enge,Cell,2017"
+"scRNA-seq assessment of the human lung, spleen, and esophagus tissue stability after cold preservation"	HCA.human_normal.TissueStability	"Madissoon,Gen Biol,2019"
+Distinct microbial and immune niches of the human colon	HCA.human_normal.ColonImmune10XSS2VDJ	"James,Nat Immu,2020"
+Spatially de ned single-cell transcriptional profiling characterizes diverse chondrocyte subtypes and nucleus pulposus progenitors in human intervertebral discs	HCA.human_normal.AtlasOfHumanIntervertebralDisc	"Gan,Bone Res,2021"
+Single-cell RNA sequencing reveals profibrotic roles of distinct epithelial and mesenchymal lineages in pulmonary fibrosis	HCA.human_disease.PulmonaryFibrosisGSE135893	"Habermann,Sci Adv,2020"
+"The Tabula Sapiens: A multiple-organ, single-cell transcriptomic atlas of humans"	17.human_TabulaSapiens	"TSC,Science,2022"
+Transcriptomic and clonal characterization of T cells in the human central nervous system	HCA.human_normal+disease.TCellsHumanCentralNervousSystem	"Pappalardo,Sci Immu,2020"
+Cross-tissue immune cell analysis reveals tissue-specific features in humans	18.human_CrossTissueImmuneCells	"Conda,Science,2022"
+Multidimensional single-cell analysis of human peripheral blood reveals characteristic features of the immune system landscape in aging and frailty	16.human_peripheralBlood	"Luo,Nat Aging,2022"
+Single-nucleus cross-tissue molecular reference maps toward understanding disease gene function	19.human_DiseaseGeneFusion	"Eraslan,Science,2022"
